@@ -2,4 +2,4 @@
 
 `Make sure the searchhub sent by the uabot is the same as the searchhub used to query in your search page.`
 
-> The searchhub you send with your search page is either in the jwt token or in the request fields.
+_The searchhub you send with your search page is either in the jwt token or in the request fields._
